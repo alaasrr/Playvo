@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sun: #ffc906;
+  --color-sky: #1bacec;
+  --color-leaf: #7dc41b;
+  --color-tang: #ff8405;
+  --color-forest: #2f7400;
+  --color-ink: #14305c;
+  --color-soft: #48608a;
+  --color-cream: #fff9f1;
+  --color-mist: #e6f6fe;
+  --color-line: #d3e4f1;
+  --color-bad: #b3261e;
+  --font-display: var(--font-baloo), system-ui, sans-serif;
+  --font-body: var(--font-cairo), system-ui, sans-serif;
+  --radius-card: 28px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white isolate font-body text-ink antialiased; overflow-x: clip; line-height: 1.75; }
+  h1, h2, h3 { @apply font-display font-bold; line-height: 1.25; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 10px; }
+  button, summary, select { cursor: pointer; }
+}
+
+@layer components {
+  .wrap { width: min(1200px, 100% - 2.5rem); margin-inline: auto; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 font-display text-lg font-bold; --lip: #d9a700; box-shadow: 0 5px 0 var(--lip); transition: transform .15s, box-shadow .15s, filter .15s; }
+  .btn:hover { filter: brightness(1.04); transform: translateY(-1px); box-shadow: 0 6px 0 var(--lip); }
+  .btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--lip); }
+  .btn:disabled { opacity: .6; cursor: progress; }
+  .btn-sun { @apply bg-sun text-ink; }
+  .btn-wa { @apply bg-forest text-white; --lip: #1f4e00; }
+  .btn-white { @apply bg-white text-ink; --lip: #c5d9e8; }
+  .field { @apply w-full min-h-13 rounded-2xl border-2 border-line bg-white px-4 py-2.5 text-base text-ink; }
+  .field:focus { @apply border-sky; outline: 3px solid rgb(27 172 236 / .25); outline-offset: 0; }
+  .field[aria-invalid="true"] { @apply border-bad; }
+}
+
+/* Category colours: <div data-color="green"> sets --c for everything inside. */
+[data-color="yellow"] { --c: var(--color-sun); --tint: #fff6d6; }
+[data-color="blue"] { --c: var(--color-sky); --tint: #e3f5fe; }
+[data-color="green"] { --c: var(--color-leaf); --tint: #eef8df; }
+[data-color="orange"] { --c: var(--color-tang); --tint: #ffeedd; }
+
+/* Playful motion. All of it stops for visitors who prefer less motion. */
+.toy { box-shadow: 0 7px 0 color-mix(in srgb, var(--c) 72%, var(--color-ink)), 0 20px 26px -14px rgb(20 48 92 / .4); transition: transform .18s, box-shadow .18s; }
+.toy:active { transform: translateY(6px) scale(.97); box-shadow: 0 1px 0 color-mix(in srgb, var(--c) 72%, var(--color-ink)); }
+.burst { opacity: 0; transform: scale(0); transition: transform .35s cubic-bezier(.3, 1.8, .5, 1), opacity .15s; }
+.toy:is(:hover, :active, :focus-visible, .live) .burst { opacity: 1; transform: translate(var(--x), var(--y)) rotate(20deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .bob { animation: bob 5.6s ease-in-out infinite; }
+  .bob:hover { animation-play-state: paused; }
+  .toy:is(:hover, :active, .live) .wiggle { animation: wiggle .6s ease-in-out; }
+  .toy.live { transform: scale(1.035); }
+  .puzzle { animation: wiggle 2.4s ease-in-out infinite; }
+  .balloon { transition: opacity .1s; animation: float-up linear infinite, sway ease-in-out infinite alternate; }
+}
+@keyframes bob { 50% { transform: translateY(-7px) rotate(.5deg); } }
+@keyframes wiggle { 25% { rotate: -14deg; } 60% { rotate: 12deg; } 80% { rotate: -5deg; } }
+@keyframes float-up { to { transform: translateY(calc(-100vh - 160px)); } }
+@keyframes sway { from { margin-left: -14px; rotate: -5deg; } to { margin-left: 14px; rotate: 5deg; } }
+
+/* Gentle scroll entrance. Browsers without support, and people who prefer less motion, simply see the content. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @media (min-width: 640px) { .rise { animation: rise both cubic-bezier(.2, .8, .3, 1); animation-timeline: view(); animation-range: entry 0% entry 55%; } }
+  }
+}
+@keyframes rise { from { opacity: 0; transform: perspective(900px) translateY(60px) rotateX(-12deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* Homepage intro. html gets the class "no-intro" when the opening is over (or was already seen). */
+.site-only, .intro-only { transition: opacity .6s .25s, translate .7s .2s cubic-bezier(.2, .9, .3, 1), visibility 0s; }
+.no-intro .intro-only { opacity: 0; visibility: hidden; transition-delay: 0s, 0s, .6s; }
+html:not(.no-intro):has(.hero) { overflow: hidden; }
+html:not(.no-intro):has(.hero) .site-only { opacity: 0; translate: 0 30px; visibility: hidden; }
+header.site, .wa-float { transition: transform .7s cubic-bezier(.2, .9, .3, 1); }
+html:not(.no-intro):has(.hero) header.site { transform: translateY(-110%); visibility: hidden; }
+html:not(.no-intro):has(.hero) .wa-float { transform: scale(0); visibility: hidden; }
+
+/* The strip where a finger pulls the paint instead of scrolling. Swiping up to scroll still works where supported. */
+.pull-zone { touch-action: none; touch-action: pan-down; cursor: grab; }

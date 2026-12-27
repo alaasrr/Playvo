@@ -1,0 +1,655 @@
+{
+ "categories": [
+  {
+   "slug": "activities",
+   "color": "blue",
+   "image_url": "/images/kids.webp",
+   "title_ar": "الأنشطة والبرامج الترفيهية والتربوية",
+   "title_en": "Fun & Educational Activities",
+   "short_ar": "نتعلّم ونلعب ونبدع ضمن بيئة آمنة ومحفّزة.",
+   "short_en": "Learn, play and create in a safe, motivating environment.",
+   "intro_ar": "نصمم برامج تناسب أعمار الأطفال واحتياجاتهم، وتجمع بين المتعة والتعلّم والمشاركة، ضمن بيئة آمنة ومحفّزة. نقدّمها للأطفال واليافعين، والمدارس والمؤسسات والجمعيات والهيئات.",
+   "intro_en": "We design programs that suit children’s ages and needs, combining fun, learning and participation in a safe, motivating environment. They are for children and youth, schools, institutions, associations and organizations.",
+   "services": [
+    {
+     "slug": "group-games",
+     "title_ar": "ألعاب جماعية",
+     "title_en": "Group games",
+     "desc_ar": "ألعاب جماعية تناسب أعمار الأطفال وتشجّعهم على المشاركة.",
+     "desc_en": "Group games suited to the children’s ages that encourage everyone to take part.",
+     "images": []
+    },
+    {
+     "slug": "theatre",
+     "title_ar": "أنشطة مسرحية",
+     "title_en": "Theatre activities",
+     "desc_ar": "أنشطة مسرحية تجمع بين المتعة والتعلّم.",
+     "desc_en": "Theatre activities that combine fun and learning.",
+     "images": []
+    },
+    {
+     "slug": "competitions",
+     "title_ar": "مسابقات",
+     "title_en": "Competitions",
+     "desc_ar": "مسابقات مرحة للأطفال واليافعين.",
+     "desc_en": "Playful competitions for children and youth.",
+     "images": []
+    },
+    {
+     "slug": "workshops",
+     "title_ar": "ورش عمل",
+     "title_en": "Workshops",
+     "desc_ar": "ورش عمل إبداعية وتعليمية.",
+     "desc_en": "Creative and educational workshops.",
+     "images": []
+    },
+    {
+     "slug": "interactive-segments",
+     "title_ar": "فقرات تفاعلية",
+     "title_en": "Interactive segments",
+     "desc_ar": "فقرات تفاعلية تُشرك الأطفال ضمن البرنامج.",
+     "desc_en": "Interactive segments that bring children into the program.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "trips",
+   "color": "green",
+   "image_url": "/images/trip.webp",
+   "title_ar": "الرحلات والمخيمات والبرامج الموسمية",
+   "title_en": "Trips, Camps & Seasonal Programs",
+   "short_ar": "تجارب تصنع الذكريات، مع تنسيق متكامل للتفاصيل.",
+   "short_en": "Experiences that make memories, with every detail coordinated.",
+   "intro_ar": "نخطط وننفذ رحلات ترفيهية وتربوية، ومخيمات وأنشطة موسمية وأياماً مفتوحة، مع تنسيق البرنامج والتجهيزات واحتياجات المشاركين. ونتولى متابعة التفاصيل وتأمين المستلزمات والنقل عند الحاجة.",
+   "intro_en": "We plan and run recreational and educational trips, camps, seasonal activities and open days, coordinating the program, equipment and participants’ needs. We follow up on the details and arrange supplies and transport when needed.",
+   "services": [
+    {
+     "slug": "recreational-trips",
+     "title_ar": "رحلات ترفيهية وتربوية",
+     "title_en": "Recreational & educational trips",
+     "desc_ar": "برامج يومية تجمع بين الترفيه والتربية، مع إعداد البرنامج ومتابعة التفاصيل.",
+     "desc_en": "Day programs that combine recreation and education, with the plan and details handled for you.",
+     "images": [
+      "/images/trip.webp"
+     ]
+    },
+    {
+     "slug": "camps",
+     "title_ar": "مخيمات",
+     "title_en": "Camps",
+     "desc_ar": "مخيمات ترفيهية وتربوية.",
+     "desc_en": "Recreational and educational camps.",
+     "images": []
+    },
+    {
+     "slug": "seasonal-programs",
+     "title_ar": "أنشطة وبرامج موسمية",
+     "title_en": "Seasonal programs",
+     "desc_ar": "أنشطة وبرامج مخصّصة للمواسم المختلفة.",
+     "desc_en": "Activities and programs designed for different seasons.",
+     "images": []
+    },
+    {
+     "slug": "open-days",
+     "title_ar": "أيام مفتوحة وأنشطة خارجية",
+     "title_en": "Open days & outdoor activities",
+     "desc_ar": "أيام مفتوحة وأنشطة خارجية مع تنسيق البرنامج والتجهيزات.",
+     "desc_en": "Open days and outdoor activities, with the program and equipment coordinated.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "events",
+   "color": "orange",
+   "image_url": "/images/party.webp",
+   "title_ar": "الحفلات والمناسبات والاحتفالات",
+   "title_en": "Parties, Events & Celebrations",
+   "short_ar": "مناسبتك تستحق أن تكون استثنائية.",
+   "short_en": "Your occasion deserves to be exceptional.",
+   "intro_ar": "نحوّل أفكاركم إلى مناسبات متكاملة، وننسّق تفاصيل الاحتفال بما يناسب طبيعته والفئة المستهدفة والميزانية.",
+   "intro_en": "We turn your ideas into complete events and coordinate the celebration to suit its nature, audience and budget.",
+   "services": [
+    {
+     "slug": "birthdays",
+     "title_ar": "أعياد ميلاد",
+     "title_en": "Birthdays",
+     "desc_ar": "تنظيم أعياد الميلاد وتنسيق تفاصيل الاحتفال.",
+     "desc_en": "Birthday parties, organized and coordinated down to the details.",
+     "images": [
+      "/images/party.webp"
+     ]
+    },
+    {
+     "slug": "graduations",
+     "title_ar": "حفلات تخرّج",
+     "title_en": "Graduations",
+     "desc_ar": "تنظيم حفلات التخرّج وتنسيق تفاصيلها.",
+     "desc_en": "Graduation celebrations, organized and coordinated.",
+     "images": []
+    },
+    {
+     "slug": "newborn-receptions",
+     "title_ar": "استقبال مولود",
+     "title_en": "Newborn receptions",
+     "desc_ar": "تنسيق مناسبات استقبال المولود.",
+     "desc_en": "Coordinated receptions to welcome a newborn.",
+     "images": []
+    },
+    {
+     "slug": "honoring-ceremonies",
+     "title_ar": "حفلات تكريم",
+     "title_en": "Honoring ceremonies",
+     "desc_ar": "تنظيم مناسبات التكريم.",
+     "desc_en": "Organized ceremonies to honor and recognize people.",
+     "images": []
+    },
+    {
+     "slug": "family-celebrations",
+     "title_ar": "احتفالات عائلية",
+     "title_en": "Family celebrations",
+     "desc_ar": "احتفالات عائلية بما يناسب فكرتكم وميزانيتكم.",
+     "desc_en": "Family celebrations that fit your idea and budget.",
+     "images": []
+    },
+    {
+     "slug": "school-parties",
+     "title_ar": "حفلات مدرسية",
+     "title_en": "School parties",
+     "desc_ar": "حفلات للمدارس تناسب أعمار الطلاب.",
+     "desc_en": "School parties suited to the students’ ages.",
+     "images": []
+    },
+    {
+     "slug": "festivals",
+     "title_ar": "مهرجانات",
+     "title_en": "Festivals",
+     "desc_ar": "تنظيم المهرجانات وتنسيق فعالياتها.",
+     "desc_en": "Festivals, organized with their activities coordinated.",
+     "images": []
+    },
+    {
+     "slug": "institutional-events",
+     "title_ar": "مناسبات الجمعيات والمؤسسات والاحتفالات العامة",
+     "title_en": "Institutional events & public celebrations",
+     "desc_ar": "مناسبات للجمعيات والمؤسسات واحتفالات عامة.",
+     "desc_en": "Events for associations and institutions, and public celebrations.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "music",
+   "color": "yellow",
+   "image_url": "/images/dance.webp",
+   "title_ar": "الإنتاج الموسيقي والفني",
+   "title_en": "Music & Artistic Production",
+   "short_ar": "من مناسبتك... نصنع لك أغنية لا تُنسى.",
+   "short_en": "From your occasion, we make an unforgettable song.",
+   "intro_ar": "نحوّل مناسبتك إلى ذكرى موسيقية خاصة، من خلال إنتاج أغنية تحمل اسمك أو رسالتك، بالتعاون مع متخصصين في الكتابة والتلحين والتوزيع والتسجيل.",
+   "intro_en": "We turn your occasion into a musical memory by producing a song that carries your name or message, together with specialists in writing, composing, arranging and recording.",
+   "services": [
+    {
+     "slug": "custom-song",
+     "title_ar": "إنتاج أغنية خاصة",
+     "title_en": "Custom song production",
+     "desc_ar": "مراحل الإنتاج: الفكرة والكلمات، التلحين، التوزيع الموسيقي، التسجيل الصوتي، والمونتاج.",
+     "desc_en": "Production stages: idea and lyrics, composition, musical arrangement, voice recording and editing.",
+     "images": [
+      "/images/dance.webp"
+     ]
+    },
+    {
+     "slug": "wedding-songs",
+     "title_ar": "أغنيات للأعراس",
+     "title_en": "Wedding songs",
+     "desc_ar": "أغنية خاصة بعرسكم تحمل أسماءكم أو رسالتكم.",
+     "desc_en": "A song for your wedding that carries your names or message.",
+     "images": []
+    },
+    {
+     "slug": "birthday-songs",
+     "title_ar": "أغنيات لأعياد الميلاد",
+     "title_en": "Birthday songs",
+     "desc_ar": "أغنية عيد ميلاد تحمل اسم صاحب المناسبة.",
+     "desc_en": "A birthday song that carries the name of the person celebrating.",
+     "images": []
+    },
+    {
+     "slug": "graduation-songs",
+     "title_ar": "أغنيات للتخرّج",
+     "title_en": "Graduation songs",
+     "desc_ar": "أغنية خاصة بمناسبة التخرّج.",
+     "desc_en": "A song made for a graduation.",
+     "images": []
+    },
+    {
+     "slug": "newborn-celebration-songs",
+     "title_ar": "أغنيات للمواليد والاحتفالات",
+     "title_en": "Newborn & celebration songs",
+     "desc_ar": "أغنيات خاصة للمواليد وسائر الاحتفالات.",
+     "desc_en": "Songs for newborns and other celebrations.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "rentals",
+   "color": "blue",
+   "image_url": "/images/i4.webp",
+   "title_ar": "تأجير الألعاب والتجهيزات الترفيهية",
+   "title_en": "Games & Entertainment Rentals",
+   "short_ar": "مساحة أكبر للحركة والمرح.",
+   "short_en": "More room to move and play.",
+   "intro_ar": "ألعاب هوائية ونشاطات حركية وترفيهية، مع إمكانية تجهيز المساحة بما يتناسب مع أعمار الأطفال وطبيعة النشاط. تأجير الألعاب حسب نوع النشاط والمساحة المتاحة.",
+   "intro_en": "Inflatable games and active entertainment, with the space set up to suit the children’s ages and the activity. Games are rented according to the type of activity and the space available.",
+   "services": [
+    {
+     "slug": "inflatable-games",
+     "title_ar": "ألعاب هوائية قابلة للنفخ",
+     "title_en": "Inflatable games",
+     "desc_ar": "منزلقات وألعاب قابلة للنفخ وتجهيزات ترفيهية متنوعة، بمساحات لعب وحركة تناسب مختلف المناسبات.",
+     "desc_en": "Slides, inflatable games and varied entertainment equipment, with play areas for all kinds of occasions.",
+     "images": [
+      "/images/i4.webp",
+      "/images/i1.webp",
+      "/images/i2.webp",
+      "/images/i3.webp",
+      "/images/i5.webp",
+      "/images/i6.webp"
+     ]
+    },
+    {
+     "slug": "inflatable-bus",
+     "title_ar": "باص الألعاب الهوائي",
+     "title_en": "Inflatable play bus",
+     "desc_ar": "لعبة هوائية كبيرة على شكل باص.",
+     "desc_en": "A large inflatable game in the shape of a bus.",
+     "images": [
+      "/images/bus.webp"
+     ]
+    },
+    {
+     "slug": "bubble-soccer",
+     "title_ar": "كرة القدم داخل الفقاعات",
+     "title_en": "Bubble soccer",
+     "desc_ar": "تجربة رياضية مليئة بالحماس والضحك، مع 10 فقاعات هوائية. مناسبة للمدارس، المهرجانات، أعياد الميلاد والأنشطة الجماعية.",
+     "desc_en": "A sports experience full of excitement and laughter, with 10 inflatable bubbles. Suitable for schools, festivals, birthdays and group activities.",
+     "images": [
+      "/images/soccer.webp"
+     ]
+    },
+    {
+     "slug": "giant-mascots",
+     "title_ar": "شخصيات كرتونية ضخمة",
+     "title_en": "Giant cartoon mascots",
+     "desc_ar": "شخصيات كرتونية ضخمة تستقبل الأطفال وتشاركهم الصور واللحظات الجميلة، وتضيف أجواءً مرحة إلى الحفلات والأنشطة.",
+     "desc_en": "Giant cartoon characters that welcome children, join their photos and bring a playful mood to parties and activities.",
+     "images": [
+      "/images/m2.webp",
+      "/images/m5.webp",
+      "/images/m6.webp",
+      "/images/m1.webp",
+      "/images/m3.webp",
+      "/images/m4.webp",
+      "/images/m7.webp"
+     ]
+    },
+    {
+     "slug": "air-dancers",
+     "title_ar": "عارضات هوائية متحركة",
+     "title_en": "Air dancers",
+     "desc_ar": "عارضات هوائية متحركة بأسهم ترحيبية، إضافة لافتة لاستقبال الضيوف والترويج.",
+     "desc_en": "Moving air dancers with welcome arrows, an eye-catching way to greet guests and promote.",
+     "images": [
+      "/images/tube1.webp",
+      "/images/tube2.webp"
+     ]
+    },
+    {
+     "slug": "chef-air-dancer",
+     "title_ar": "شخصية الشيف الهوائية",
+     "title_en": "Chef air dancer",
+     "desc_ar": "شخصية هوائية على شكل شيف لاستقبال الضيوف والترويج.",
+     "desc_en": "A chef-shaped inflatable character for greeting guests and promotion.",
+     "images": [
+      "/images/chef.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "decor",
+   "color": "orange",
+   "image_url": "/images/d3.webp",
+   "title_ar": "الديكور والتنسيق والتجهيزات",
+   "title_en": "Decor, Styling & Equipment",
+   "short_ar": "ننسّق التفاصيل لتكتمل الصورة.",
+   "short_en": "We style the details that complete the picture.",
+   "intro_ar": "نجهّز المساحات وننسّق أجواء المناسبات بما يتناسب مع الفكرة والهوية والألوان المختارة.",
+   "intro_en": "We prepare spaces and style the mood of each occasion to match the idea, identity and chosen colors.",
+   "services": [
+    {
+     "slug": "balloon-decor",
+     "title_ar": "تنسيق البالونات",
+     "title_en": "Balloon styling",
+     "desc_ar": "تنسيق بالونات بالألوان المختارة لمناسبتكم.",
+     "desc_en": "Balloon styling in the colors you choose for your occasion.",
+     "images": [
+      "/images/d3.webp",
+      "/images/d5.webp"
+     ]
+    },
+    {
+     "slug": "flowers",
+     "title_ar": "تنسيق الورود",
+     "title_en": "Flower arrangements",
+     "desc_ar": "تنسيق ورود يتناسب مع فكرة المناسبة وألوانها.",
+     "desc_en": "Flower arrangements that match the idea and colors of the occasion.",
+     "images": [
+      "/images/d4.webp",
+      "/images/d2.webp"
+     ]
+    },
+    {
+     "slug": "photo-backdrops",
+     "title_ar": "خلفيات تصوير",
+     "title_en": "Photo backdrops",
+     "desc_ar": "خلفيات تصوير متنوعة للمناسبات والاحتفالات.",
+     "desc_en": "A variety of photo backdrops for occasions and celebrations.",
+     "images": [
+      "/images/d1.webp",
+      "/images/d5.webp"
+     ]
+    },
+    {
+     "slug": "reception-tables",
+     "title_ar": "طاولات استقبال",
+     "title_en": "Reception tables",
+     "desc_ar": "تجهيز وتنسيق طاولات الاستقبال.",
+     "desc_en": "Reception tables, prepared and styled.",
+     "images": []
+    },
+    {
+     "slug": "space-styling",
+     "title_ar": "تنسيق المساحات",
+     "title_en": "Space styling",
+     "desc_ar": "تجهيز المساحات وتنسيق أجوائها.",
+     "desc_en": "Spaces prepared and styled to set the mood.",
+     "images": [
+      "/images/d2.webp"
+     ]
+    },
+    {
+     "slug": "technical-equipment",
+     "title_ar": "التجهيزات الفنية",
+     "title_en": "Technical equipment",
+     "desc_ar": "صوت، إضاءة، شاشات، مؤثرات وتجهيزات خاصة بالمناسبات.",
+     "desc_en": "Sound, lighting, screens, effects and special event equipment.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "logistics",
+   "color": "green",
+   "image_url": "/images/d5.webp",
+   "title_ar": "النقل والخدمات اللوجستية",
+   "title_en": "Transport & Logistics",
+   "short_ar": "أنت تحدد المناسبة... ونحن نتولى التفاصيل.",
+   "short_en": "You choose the occasion. We take care of the details.",
+   "intro_ar": "نوفر خدمات النقل والتنسيق والتجهيز والتوريد اللازمة لتنفيذ الأنشطة والمناسبات، وفق طبيعة كل فعالية واحتياجاتها.",
+   "intro_en": "We provide the transport, coordination, setup and supply needed to run activities and events, according to the nature and needs of each one.",
+   "services": [
+    {
+     "slug": "participant-transport",
+     "title_ar": "نقل المشاركين",
+     "title_en": "Participant transport",
+     "desc_ar": "تنسيق نقل المشاركين في الأنشطة والمناسبات.",
+     "desc_en": "Coordinated transport for participants in activities and events.",
+     "images": []
+    },
+    {
+     "slug": "team-equipment-transport",
+     "title_ar": "نقل الفرق والمعدات",
+     "title_en": "Team & equipment transport",
+     "desc_ar": "تنسيق نقل الفرق العاملة والمعدات والتجهيزات.",
+     "desc_en": "Coordinated transport for working teams, gear and equipment.",
+     "images": []
+    },
+    {
+     "slug": "materials-tools",
+     "title_ar": "تأمين المواد والأدوات",
+     "title_en": "Materials & tools",
+     "desc_ar": "تأمين المواد والأدوات والمستلزمات.",
+     "desc_en": "Materials, tools and supplies, arranged for you.",
+     "images": []
+    },
+    {
+     "slug": "organizational-follow-up",
+     "title_ar": "متابعة تنظيمية",
+     "title_en": "Organizational follow-up",
+     "desc_ar": "متابعة الاحتياجات التنظيمية للفعالية.",
+     "desc_en": "Follow-up on the event’s organizational needs.",
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "hospitality",
+   "color": "yellow",
+   "image_url": "/images/box.webp",
+   "title_ar": "الضيافة والتوريد",
+   "title_en": "Hospitality & Supply",
+   "short_ar": "ضيافة مميزة... وتفاصيل مدروسة.",
+   "short_en": "Distinctive hospitality, carefully considered details.",
+   "intro_ar": "نوفر خدمات الضيافة والتوريد بما يتناسب مع عدد المشاركين وطبيعة المناسبة، مع تنسيق المستلزمات المطلوبة مسبقاً.",
+   "intro_en": "We provide hospitality and supply services to suit the number of participants and the nature of the occasion, with the required items coordinated in advance.",
+   "services": [
+    {
+     "slug": "hospitality-service",
+     "title_ar": "الضيافة",
+     "title_en": "Hospitality",
+     "desc_ar": "ضيافة وحلويات ومياه وعصائر ووجبات وفق الطلب.",
+     "desc_en": "Refreshments, sweets, water, juices and meals on request.",
+     "images": [
+      "/images/box.webp"
+     ]
+    },
+    {
+     "slug": "event-supply",
+     "title_ar": "التوريد",
+     "title_en": "Supply",
+     "desc_ar": "مواد وأدوات ومستلزمات تشغيلية للأنشطة والفعاليات.",
+     "desc_en": "Materials, tools and operating supplies for activities and events.",
+     "images": []
+    }
+   ]
+  }
+ ],
+ "content": {
+  "hero_title": {
+   "ar": "نصنع الفرح... ونترك أثراً",
+   "en": "Fun Activities For Kids & More"
+  },
+  "hero_text": {
+   "ar": "تجارب آمنة، أنشطة هادفة، وفعاليات لا تُنسى.",
+   "en": "Safe experiences, meaningful activities and unforgettable events."
+  },
+  "services_title": {
+   "ar": "من الفكرة إلى التنفيذ",
+   "en": "From idea to execution"
+  },
+  "services_text": {
+   "ar": "كل خدمات مناسبتك في مكان واحد",
+   "en": "All your event services in one place"
+  },
+  "about_title": {
+   "ar": "من نحن",
+   "en": "About us"
+  },
+  "about_text": {
+   "ar": "PLAYVO مؤسسة متخصصة في تصميم وتنظيم وتنفيذ الأنشطة والبرامج الترفيهية والتربوية والاجتماعية للأطفال واليافعين، وتنظيم الحفلات والمناسبات، وإنتاج المحتوى الفني والموسيقي.",
+   "en": "PLAYVO specializes in designing, organizing and running recreational, educational and social activities for children and youth, organizing parties and events, and producing artistic and musical content."
+  },
+  "about_image": {
+   "ar": "/images/kids.webp",
+   "en": "/images/kids.webp"
+  },
+  "experience_years": {
+   "ar": "31",
+   "en": "31"
+  },
+  "experience_text": {
+   "ar": "خبرة عملية في تنظيم الأنشطة والفعاليات وتقديم تجارب مميزة ومنظمة.",
+   "en": "Hands-on experience in organizing activities and events and delivering distinctive, well-run experiences."
+  },
+  "vision": {
+   "ar": "أن نكون الخيار الأول للأنشطة والفعاليات المميزة، ونصنع تجارب ممتعة وآمنة.",
+   "en": "To be the first choice for distinctive activities and events, creating enjoyable and safe experiences."
+  },
+  "mission": {
+   "ar": "تقديم خدمات إبداعية متكاملة تحترم حقوق الطفل وكرامته.",
+   "en": "To provide complete creative services that respect children’s rights and dignity."
+  },
+  "values": {
+   "ar": "الجودة، الإبداع، الالتزام، السلامة، والعمل بروح الفريق.",
+   "en": "Quality, creativity, commitment, safety and teamwork."
+  },
+  "safety": {
+   "ar": "نضع سلامة الطفل وحمايته في أولويتنا",
+   "en": "Child safety is our priority"
+  },
+  "phone": {
+   "ar": "71 271 511",
+   "en": "71 271 511"
+  },
+  "whatsapp": {
+   "ar": "96171271511",
+   "en": "96171271511"
+  },
+  "email": {
+   "ar": "playvo.kids1@gmail.com",
+   "en": "playvo.kids1@gmail.com"
+  },
+  "instagram": {
+   "ar": "",
+   "en": ""
+  },
+  "facebook": {
+   "ar": "",
+   "en": ""
+  },
+  "seo_title": {
+   "ar": "Playvo | أنشطة وحفلات وترفيه للأطفال",
+   "en": "Playvo | Fun Activities For Kids & More"
+  },
+  "seo_description": {
+   "ar": "أنشطة ترفيهية وتربوية، رحلات ومخيمات، حفلات ومناسبات، تأجير ألعاب هوائية، ديكور، ضيافة وخدمات لوجستية. خبرة 31 عاماً.",
+   "en": "Recreational and educational activities, trips and camps, parties and events, inflatable rentals, decor, hospitality and logistics. 31 years of experience."
+  }
+ },
+ "gallery": [
+  {
+   "url": "/images/soccer.webp",
+   "alt_ar": "كرة القدم داخل الفقاعات",
+   "alt_en": "Bubble soccer"
+  },
+  {
+   "url": "/images/i4.webp",
+   "alt_ar": "قلعة هوائية مع منزلق",
+   "alt_en": "Inflatable castle with slide"
+  },
+  {
+   "url": "/images/m2.webp",
+   "alt_ar": "شخصية أرنب ضخمة",
+   "alt_en": "Giant rabbit mascot"
+  },
+  {
+   "url": "/images/d3.webp",
+   "alt_ar": "خلفية تصوير مع بالونات وورود",
+   "alt_en": "Photo backdrop with balloons and flowers"
+  },
+  {
+   "url": "/images/trip.webp",
+   "alt_ar": "أطفال يلعبون على منزلق هوائي",
+   "alt_en": "Children playing on an inflatable slide"
+  },
+  {
+   "url": "/images/dance.webp",
+   "alt_ar": "عرض بأجنحة مضيئة",
+   "alt_en": "Performance with light-up wings"
+  },
+  {
+   "url": "/images/m5.webp",
+   "alt_ar": "شخصية باندا ضخمة",
+   "alt_en": "Giant panda mascot"
+  },
+  {
+   "url": "/images/bus.webp",
+   "alt_ar": "باص الألعاب الهوائي",
+   "alt_en": "Inflatable play bus"
+  },
+  {
+   "url": "/images/d1.webp",
+   "alt_ar": "ديكور أجنحة مضيئة",
+   "alt_en": "Illuminated wings decor"
+  },
+  {
+   "url": "/images/m6.webp",
+   "alt_ar": "شخصية دب أزرق ضخمة",
+   "alt_en": "Giant blue bear mascot"
+  },
+  {
+   "url": "/images/d5.webp",
+   "alt_ar": "قوس بالونات ذهبية وبيضاء",
+   "alt_en": "Gold and white balloon arch"
+  },
+  {
+   "url": "/images/box.webp",
+   "alt_ar": "علبة ضيافة Playvo",
+   "alt_en": "Playvo party box"
+  },
+  {
+   "url": "/images/tube1.webp",
+   "alt_ar": "عارضة هوائية متحركة",
+   "alt_en": "Air dancer"
+  },
+  {
+   "url": "/images/i5.webp",
+   "alt_ar": "لعبة هوائية على شكل قرد",
+   "alt_en": "Monkey-shaped inflatable"
+  },
+  {
+   "url": "/images/d4.webp",
+   "alt_ar": "ركن ورود مضاء",
+   "alt_en": "Illuminated floral corner"
+  },
+  {
+   "url": "/images/i2.webp",
+   "alt_ar": "لعبة هوائية مع منزلق",
+   "alt_en": "Inflatable game with slide"
+  },
+  {
+   "url": "/images/m3.webp",
+   "alt_ar": "شخصية رمضانية ضخمة",
+   "alt_en": "Giant Ramadan mascot"
+  },
+  {
+   "url": "/images/i1.webp",
+   "alt_ar": "مسار عوائق هوائي",
+   "alt_en": "Inflatable obstacle course"
+  },
+  {
+   "url": "/images/party.webp",
+   "alt_ar": "تنسيق ورود لمناسبة",
+   "alt_en": "Rose arrangement for an occasion"
+  },
+  {
+   "url": "/images/chef.webp",
+   "alt_ar": "شخصية الشيف الهوائية",
+   "alt_en": "Chef air dancer"
+  }
+ ]
+}
